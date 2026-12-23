@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Freedom Way — Open Path. Full Control.">
+  <defs>
+    <radialGradient id="bgGlow" cx="76%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1E1E1E"/>
+      <stop offset="55%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </radialGradient>
+    <radialGradient id="globeSphere" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="65%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#737373"/>
+      <stop offset="48%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D4D4D4"/>
+    </linearGradient>
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="globeClip">
+      <circle cx="910" cy="210" r="142"/>
+    </clipPath>
+    <clipPath id="frameClip">
+      <rect width="1200" height="420" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Canvas -->
+    <rect width="1200" height="420" fill="url(#bgGlow)"/>
+
+    <!-- Subtle architectural grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+      <line x1="0" y1="70" x2="1200" y2="70"/>
+      <line x1="0" y1="140" x2="1200" y2="140"/>
+      <line x1="0" y1="210" x2="1200" y2="210"/>
+      <line x1="0" y1="280" x2="1200" y2="280"/>
+      <line x1="0" y1="350" x2="1200" y2="350"/>
+      <line x1="120" y1="0" x2="120" y2="420"/>
+      <line x1="240" y1="0" x2="240" y2="420"/>
+      <line x1="360" y1="0" x2="360" y2="420"/>
+      <line x1="480" y1="0" x2="480" y2="420"/>
+      <line x1="600" y1="0" x2="600" y2="420"/>
+      <line x1="720" y1="0" x2="720" y2="420"/>
+      <line x1="840" y1="0" x2="840" y2="420"/>
+      <line x1="960" y1="0" x2="960" y2="420"/>
+      <line x1="1080" y1="0" x2="1080" y2="420"/>
+    </g>
+
+    <!-- Orbital rings behind globe -->
+    <ellipse cx="910" cy="210" rx="194" ry="194" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 8"/>
+    <ellipse cx="910" cy="210" rx="170" ry="170" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+    <ellipse cx="910" cy="210" rx="224" ry="86" transform="rotate(-18 910 210)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Minimalist Monochrome Wireframe Globe -->
+    <circle cx="910" cy="210" r="142" fill="url(#globeSphere)" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5"/>
+    <g clip-path="url(#globeClip)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1">
+      <!-- Parallels -->
+      <ellipse cx="910" cy="210" rx="142" ry="30"/>
+      <ellipse cx="910" cy="158" rx="131" ry="24"/>
+      <ellipse cx="910" cy="262" rx="131" ry="24"/>
+      <ellipse cx="910" cy="112" rx="102" ry="16"/>
+      <ellipse cx="910" cy="308" rx="102" ry="16"/>
+      <!-- Meridians -->
+      <ellipse cx="910" cy="210" rx="34" ry="142"/>
+      <ellipse cx="910" cy="210" rx="82" ry="142"/>
+      <ellipse cx="910" cy="210" rx="122" ry="142"/>
+      <line x1="910" y1="68" x2="910" y2="352"/>
+      <!-- Subtle terminator shade -->
+      <circle cx="980" cy="245" r="140" fill="#000000" fill-opacity="0.45" stroke="none"/>
+    </g>
+
+    <!-- Stylized abstract great-circle connection arc -->
+    <path d="M 816 254 Q 906 108 996 164" stroke="url(#arcGrad)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <path d="M 816 254 Q 878 216 942 232" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="3 5" fill="none"/>
+
+    <!-- Origin & Destination nodes -->
+    <circle cx="816" cy="254" r="12" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="816" cy="254" r="4.5" fill="#A3A3A3"/>
+
+    <circle cx="996" cy="164" r="18" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="996" cy="164" r="10" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.2"/>
+    <circle cx="996" cy="164" r="4.5" fill="#FFFFFF"/>
+
+    <circle cx="942" cy="232" r="3" fill="#737373"/>
+    <circle cx="868" cy="150" r="2.2" fill="#525252"/>
+    <circle cx="952" cy="126" r="2.2" fill="#737373"/>
+
+    <!-- Left Content Block -->
+    <!-- Status Pill -->
+    <rect x="76" y="84" width="218" height="30" rx="15" fill="#171717" stroke="#303030" stroke-width="1"/>
+    <circle cx="95" cy="99" r="3.5" fill="#FFFFFF"/>
+    <text x="108" y="103.5" fill="#D4D4D4" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">WINDOWS · v1.7.0</text>
+
+    <!-- Brand Wordmark -->
+    <text x="74" y="190" fill="#FFFFFF" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="6">FREEDOM</text>
+    <text x="74" y="254" fill="#FFFFFF" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="68" font-weight="300" letter-spacing="14">WAY</text>
+
+    <!-- Accent Rule -->
+    <rect x="76" y="278" width="120" height="2" fill="url(#lineFade)"/>
+
+    <!-- Tagline -->
+    <text x="76" y="314" fill="#E5E5E5" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.6">Open Path. Full Control.</text>
+
+    <!-- Minimal Spec Caption -->
+    <text x="76" y="346" fill="#8A8A8A" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" letter-spacing="0.4">Native WinUI 3 Desktop  ·  Zero WebView2  ·  Local-First Privacy</text>
+  </g>
+
+  <!-- Crisp outer hairline frame (visible on both dark and light GitHub themes) -->
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="19.5" stroke="#2B2B2B" stroke-width="1.5"/>
+</svg>

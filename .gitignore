@@ -1,0 +1,18 @@
+# Release binaries belong on GitHub Releases, never inside git commits
+release-assets/
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.msi
+*.msix
+*.pdb
+*.db
+*.db-*
+*.log
+*.env
+data/
+dist/
+.DS_Store
+Thumbs.db

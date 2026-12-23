@@ -1,0 +1,55 @@
+Freedom Way — Proprietary Binary Distribution License
+======================================================
+
+Copyright (c) 2026 Freedom Way Contributors. All rights reserved.
+
+This repository hosts official compiled releases, documentation, and
+release metadata for **Freedom Way** (Windows Desktop).
+
+The Freedom Way source code is NOT open source and is NOT licensed under
+any open-source license.
+
+1. Permitted Use
+----------------
+You are granted a limited, non-exclusive, non-transferable, revocable
+license to download and use unmodified official release binaries of
+Freedom Way solely for lawful personal or internal evaluation purposes,
+obtained from the official Freedom Way GitHub Releases page.
+
+2. Restrictions
+---------------
+Except as expressly permitted by applicable law or by separate written
+permission from the copyright holder, you may NOT:
+  a. Copy, redistribute, resell, rent, sublicense, or mirror modified
+     versions of the Freedom Way binaries or installer packages.
+  b. Reverse engineer, decompile, disassemble, patch, or attempt to
+     derive the source code of proprietary Freedom Way components.
+  c. Remove, alter, or obscure copyright notices, branding, version
+     information, or third-party license notices.
+  d. Represent modified builds or unrelated tools as official releases
+     of Freedom Way.
+
+3. Third-Party Open-Source & Binary Components
+----------------------------------------------
+Official Freedom Way release packages bundle or interact with separate
+third-party software components (such as `sing-box` executed as an
+unmodified external child process, `wintun.dll`, map data, and runtime
+libraries). Those third-party components are NOT covered by this
+proprietary license; each remains governed strictly by its own upstream
+license and attribution terms documented in `THIRD_PARTY_NOTICES.md`
+and in the respective `engines/` subfolders of the release archive.
+
+4. Disclaimer of Warranty & Limitation of Liability
+---------------------------------------------------
+FREEDOM WAY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AVAILABILITY, ANONYMITY, OR NON-INFRINGEMENT.
+
+Connection availability, speed, and privacy depend on the network
+endpoints you choose to use. Third-party public endpoints may observe
+connection metadata or unencrypted traffic. You assume all risks
+arising from your use of the software and any third-party servers.
+
+In no event shall the authors or copyright holders be liable for any
+direct, indirect, incidental, special, exemplary, or consequential
+damages arising out of the use of or inability to use this software.

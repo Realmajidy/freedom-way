@@ -1,0 +1,70 @@
+name: Bug Report
+description: Report a bug or connection issue in an official Freedom Way release
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **Freedom Way**.
+        **Security reminder:** Never paste private server configs (`vless://`, `vmess://`, `trojan://`, `ss://`, WireGuard keys), API tokens, or subscription URLs. Use **Settings → Export Redacted Report** instead.
+  - type: input
+    id: version
+    attributes:
+      label: Freedom Way Version
+      placeholder: "e.g., v1.7.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Full Edition (FreedomWay-win-x64)
+        - Portable Edition (FreedomWay-portable-win-x64)
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows Version
+      placeholder: "e.g., Windows 11 24H2 (26100)"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Connection Mode
+      options:
+        - System Proxy
+        - Wintun TUN
+        - Clear Proxy / Disconnected
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Freedom Way
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted Diagnostic Output (Optional)
+      description: Paste output from Settings → Export Redacted Report (verify no secrets remain).
+      render: text
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety Confirmation
+      options:
+        - label: I confirm I removed all personal keys, private configs, tokens, and sensitive IPs.
+          required: true
